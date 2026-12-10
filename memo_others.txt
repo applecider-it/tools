@@ -89,3 +89,25 @@ Files: Restore Undo Stack
 Update: Mode
 
 -----------------------------------
+
+rbenv
+
+インストール可能一覧
+
+安定板のみ
+
+rbenv install -l
+
+rbenv install -L
+
+インストール一覧
+
+rbenv versions
+
+global切り替え
+
+rbenv global 3.4.13
+
+local切り替え
+
+rbenv local 3.4.13
