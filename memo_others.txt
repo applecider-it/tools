@@ -4,6 +4,10 @@ Redis
 
 redis-cli
 
+DB指定
+
+redis-cli -n 0
+
 キー取得
 
 keys *
@@ -23,6 +27,12 @@ PSUBSCRIBE *
 モニター
 
 MONITOR
+
+MONITORはDB指定してもすべてのDBが対象になる
+
+DBを絞り込むとき
+
+redis-cli MONITOR | grep --line-buffered '\[0 '
 
 ハッシュを見る
 
