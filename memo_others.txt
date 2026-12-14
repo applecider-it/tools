@@ -78,6 +78,8 @@ server {
 
 sudo ln -s /etc/nginx/sites-available/rails_app /etc/nginx/sites-enabled/
 
+sudo rm /etc/nginx/sites-enabled/rails_app
+
 http://localhost/
 
 
