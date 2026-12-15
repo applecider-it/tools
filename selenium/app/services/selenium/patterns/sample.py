@@ -17,7 +17,7 @@ def _setup(driver):
 
   time.sleep(0.2)
 
-  link = driver.find_element(By.LINK_TEXT, "view_test")
+  link = driver.find_element(By.LINK_TEXT, "form_test")
   link.click()
 
   time.sleep(0.2)
@@ -26,9 +26,7 @@ def _setup(driver):
 def _exec(driver):
   result_all = True
 
-  radio_id = "view_test_form_radio_val_val2"
-
-  radio = driver.find_element(By.ID, radio_id)
+  radio = driver.find_element(By.ID, "form_radio_val_val2")
   result = not radio.is_selected()
   result_all = result_all and result
 
@@ -38,13 +36,14 @@ def _exec(driver):
 
   time.sleep(0.5)
 
-  btn = driver.find_element(By.CSS_SELECTOR, 'input[value="送信"]')
+  btn = driver.find_element(By.CSS_SELECTOR, 'input[value="確認"]')
   btn.click()
 
   time.sleep(0.5)
 
-  radio = driver.find_element(By.ID, radio_id)
-  result = radio.is_selected()
+  hidden = driver.find_element(By.ID, "form_radio_val")
+  value = hidden.get_attribute("value")
+  result = value == "val2"
   result_all = result_all and result
 
   print(f"Radio (After): {result}")
