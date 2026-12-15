@@ -151,3 +151,21 @@ rbenv global 3.4.13
 local切り替え
 
 rbenv local 3.4.13
+
+-----------------------------------
+
+pyenv
+
+インストール済み一覧
+
+pyenv versions
+
+インストール可能一覧
+
+pyenv install --list
+
+インストール
+
+pyenv install 3.14.4
+
+pyenv global 3.14.4
