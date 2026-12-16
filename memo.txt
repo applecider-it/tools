@@ -6,7 +6,6 @@ cd ~/workspace/github/tools
 port
 
 soketi: 6001
-wordpress: 8080
 mailhog: 8025
 
 -----------------------------------
